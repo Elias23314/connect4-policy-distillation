@@ -39,6 +39,7 @@ We trained a Deep Q-Network (DQN) teacher to play Connect Four, then distilled i
 │   ├── Tiny_MLP.ipynb                # Early step-by-step walkthrough: train the Tiny MLP by hand
 │   └── Large_MLP.ipynb               # Same walkthrough for the Large MLP (run Tiny_MLP first)
 ├── figures/                          # Teacher training loop, architecture, softmax and KL-loss diagrams
+├── transcripts/                      # Chat logs of the AI-assisted work (see AI disclosure)
 └── paper/
     └── Connect_4_Policy_Distillation.pdf  # The final paper
 ```
@@ -211,3 +212,5 @@ See the full report for agreement by game phase, the loss sweep and the discussi
 |---|---|
 | Claude | Turning the Colab/Google Drive project into this repository: replacing hard-coded Drive paths with a single `REPO_ROOT` setting in every notebook, making the chart scripts find their files relative to the repo, adding `requirements.txt` and `.gitignore`, and this README. We checked that the student notebooks still load the teacher and their saved models through the new paths and reproduce their saved test results, and that the chart scripts reproduce the figures. |
 | Claude | organizing file structure. Debugging and fixing pathing problems in the subagent. Implementing changes such as writing code to switch optimizers or other parts of the agent architecture. Move paper from google docs to latex and convert equations into latex friendly formats.|
+
+Transcripts of these AI conversations are in [`transcripts/`](transcripts/).
