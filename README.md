@@ -204,3 +204,10 @@ See the full report for agreement by game phase, the loss sweep and the discussi
 - Mnih, V., et al. (2015). Human-level control through deep reinforcement learning. *Nature*, 518, 529–533.
 - Paszke, A., & Towers, M. Reinforcement learning (DQN) tutorial. PyTorch Tutorials. https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 - Bertola, L. (2023). gymnasium-connect-four (v1.3.5). https://github.com/lucasBertola/Connect-4-Gym-env-Reinforcement-learning
+
+## AI disclosure
+
+| Tool | What we used it for |
+|---|---|
+| Claude | Turning the Colab/Google Drive project into this repository: replacing hard-coded Drive paths with a single `REPO_ROOT` setting in every notebook, making the chart scripts find their files relative to the repo, adding `requirements.txt` and `.gitignore`, and this README. We checked that the student notebooks still load the teacher and their saved models through the new paths and reproduce their saved test results, and that the chart scripts reproduce the figures. |
+| *(add)* | *(e.g. brainstorming student sizes, debugging the DQN, plotting code)* |
