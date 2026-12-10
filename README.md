@@ -135,6 +135,8 @@ Every notebook builds its paths from one line in its settings cell:
 
 ```python
 REPO_ROOT = '/content/drive/MyDrive/connect4-policy-distillation/'
+
+This was changed from the original project done in Collab for ease of replicability by claude.
 ```
 
 If you put the repo somewhere else, change only that line. The student notebooks then read the teacher from `REPO_ROOT + 'teacher/'`, import `c4_students.py` from `REPO_ROOT + 'students/'`, and save models to `students/models/`. `Distill_Students.ipynb` reads the teacher from the same folder.
