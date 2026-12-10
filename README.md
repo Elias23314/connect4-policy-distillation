@@ -39,7 +39,8 @@ We trained a Deep Q-Network (DQN) teacher to play Connect Four, then distilled i
 │   ├── Tiny_MLP.ipynb                # Early step-by-step walkthrough: train the Tiny MLP by hand
 │   └── Large_MLP.ipynb               # Same walkthrough for the Large MLP (run Tiny_MLP first)
 ├── figures/                          # Teacher training loop, architecture, softmax and KL-loss diagrams
-└── paper/                            # LaTeX source and PDF of the write-up
+└── paper/
+    └── Connect_4_Policy_Distillation.pdf  # The final paper
 ```
 
 | Path | Purpose |
@@ -193,7 +194,7 @@ Key findings:
 
 ![Agreement vs win rate](analysis/figures/02_agreement_vs_winrate_wandb.png)
 
-See the full report for agreement by game phase, the loss sweep and the discussion. The write-up is in [`paper/paper_neurips.pdf`](paper/paper_neurips.pdf).
+See the full report for agreement by game phase, the loss sweep and the discussion. The write-up is in [`paper/Connect_4_Policy_Distillation.pdf`](paper/Connect_4_Policy_Distillation.pdf).
 
 ## References
 
