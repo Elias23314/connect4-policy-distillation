@@ -1,0 +1,10 @@
+# Colab already provides torch, numpy, pandas and matplotlib.
+# gymnasium-connect-four pins an old pygame, so install it separately with --no-deps:
+#   pip install gymnasium-connect-four==1.3.5 --no-deps
+torch
+numpy
+pandas
+matplotlib
+pygame
+wandb
+jax-jumpy

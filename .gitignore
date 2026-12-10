@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+wandb/
+distill/checkpoints/
+.DS_Store
