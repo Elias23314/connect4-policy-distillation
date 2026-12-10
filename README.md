@@ -126,7 +126,7 @@ Clone this repo into the top of your Drive, so it sits at `My Drive/connect4-pol
 ```python
 from google.colab import drive
 drive.mount('/content/drive')
-!git clone https://github.com/Elias-Davatzes/connect4-policy-distillation.git /content/drive/MyDrive/connect4-policy-distillation
+!git clone https://github.com/Elias23314/connect4-policy-distillation.git /content/drive/MyDrive/connect4-policy-distillation
 ```
 
 Every notebook builds its paths from one line in its settings cell:
