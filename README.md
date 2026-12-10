@@ -4,17 +4,6 @@
 
 We trained a Deep Q-Network (DQN) teacher to play Connect Four, then distilled its policy into six smaller "student" networks: five MLPs from 1/56 of the teacher's size up to the same size, plus a small CNN with 4×4 kernels. Students learn by supervised learning on 13,287 boards labeled with the teacher's Q-values, using a KL-divergence loss on the teacher's Q-values softened at temperature τ = 0.02 (Rusu et al., 2016). We tested the hypothesis that students that agree more often with the teacher also win more often. They don't. Top-1 agreement rose steadily with size (66.3% for the Tiny MLP to 77.9% for the Same-size MLP), but win rate against the library's TeenagerPlayer bot plateaued at about 60–62% for every MLP from Small upward. The CNN, at 1/12 of the teacher's size, had one of the lowest agreement rates (71.6%) but matched the teacher's win rate (66.2% vs 65.3%). Even the Tiny MLP kept 85% of the teacher's win rate. Agreement alone is a poor measure of a student's quality, and an architecture suited to the task mattered more than size.
 
-<table>
-  <tr>
-    <td width="50%"><!-- Box 1 --></td>
-    <td width="50%"><!-- Box 2 --></td>
-  </tr>
-  <tr>
-    <td width="50%"><!-- Box 3 --></td>
-    <td width="50%"><!-- Box 4 --></td>
-  </tr>
-</table>
-
 ## Codebase map
 
 ```
@@ -215,3 +204,14 @@ See the full report for agreement by game phase, the loss sweep and the discussi
 - Mnih, V., et al. (2015). Human-level control through deep reinforcement learning. *Nature*, 518, 529–533.
 - Paszke, A., & Towers, M. Reinforcement learning (DQN) tutorial. PyTorch Tutorials. https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 - Bertola, L. (2023). gymnasium-connect-four (v1.3.5). https://github.com/lucasBertola/Connect-4-Gym-env-Reinforcement-learning
+
+<table>
+  <tr>
+    <td width="50%"><!-- Box 1 --></td>
+    <td width="50%"><!-- Box 2 --></td>
+  </tr>
+  <tr>
+    <td width="50%"><!-- Box 3 --></td>
+    <td width="50%"><!-- Box 4 --></td>
+  </tr>
+</table>
