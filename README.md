@@ -35,7 +35,10 @@ We trained a Deep Q-Network (DQN) teacher to play Connect Four, then distilled i
 │   ├── TAKEAWAYS.md                  # What each chart shows
 │   ├── report_tables.docx            # Report tables, including the loss/τ sweep
 │   └── figures/                      # The 12 generated charts
-├── figures/                          # Architecture, softmax and KL-loss diagrams
+├── walkthroughs/
+│   ├── Tiny_MLP.ipynb                # Early step-by-step walkthrough: train the Tiny MLP by hand
+│   └── Large_MLP.ipynb               # Same walkthrough for the Large MLP (run Tiny_MLP first)
+├── figures/                          # Teacher training loop, architecture, softmax and KL-loss diagrams
 └── paper/                            # LaTeX source and PDF of the write-up
 ```
 
@@ -48,6 +51,7 @@ We trained a Deep Q-Network (DQN) teacher to play Connect Four, then distilled i
 | `students/07_Compare_in_WandB.ipynb` | Reads every finished run from W&B, averages each model over seeds, and logs one comparison table and three charts. It retrains nothing. |
 | `students/models/` | The seed-0 weights of each student, written by Step 8 of each notebook. |
 | `distill/Distill_Students.ipynb` | The notebook that produced the report's numbers (W&B project `connect4-distill`). Checkpoints go to `distill/checkpoints/`, which git ignores. |
+| `walkthroughs/` | The first, heavily commented notebooks written before `c4_students.py`. They read the teacher from `teacher/` and save to `walkthroughs/results/` (git-ignored). Not needed to reproduce the results. |
 | `analysis/` | `python analysis/make_charts.py` regenerates `analysis/figures/` from `distill/final_runs_summary.csv`. It runs from any working directory. |
 
 ## Architecture diagrams
