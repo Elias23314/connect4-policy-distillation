@@ -1,9 +1,25 @@
 # Repo setup chat log: connect4-policy-distillation
 
----
 
-**Claude** *(start of message not included)*
 
+Can you help me move the code and projects i have in my drive folders into a new github repository while maintaining path strucure.
+
+Claude · 8:21 PM
+
+I'm finding the project files in your Drive and mapping what depends on what, and then I'll propose a layout.
+
+Here's the layout I'm proposing:
+
+connect4-policy-distillation/
+├── README.md              (from your draft, with paths fixed)
+├── requirements.txt       (.gitignore drops __pycache__, wandb/, checkpoints)
+├── teacher/               DQN.ipynb, teacher_v1.pt, teacher_data_v1.npz
+├── students/              c4_students.py, notebooks 00–07, README, models/*.pt
+├── distill/               Distill_Students.ipynb, final_runs_summary.csv
+├── analysis/              make_charts*.py, TAKEAWAYS.md, figures/ (the 12 charts)
+├── figures/               architecture, softmax and KL diagrams
+└── paper/                 main.tex, references.bib, .sty, figures/, paper_neurips.pdf
+How the paths work: every notebook gets one line, REPO_ROOT = '/content/drive/MyDrive/connect4-policy-distillation/'
 Two things are still needed:
 
 1. **DQN.ipynb.** It wasn't in the zip. Could you drag it into this thread?
